@@ -1,16 +1,23 @@
 
 <!doctype html>
 
-<html lang="en">
+<html lang="pr-br">
   <head>
     <meta charset="utf-8" />
     <meta
       name="viewport"
       content="width=device-width, initial-scale=1.0"
     />
+    <style>
+      @tailwind base;
+      @tailwind components;
+      @tailwind utilities;
+
+      @import './style.css';
+    </style>
     <title>Chatbot</title>
   </head>
-  <body>
+  <body  class="flex h-screen items-start justify-center mt-4">
 
     <div id="container"></div>
 

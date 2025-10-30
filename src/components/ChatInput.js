@@ -10,7 +10,7 @@ const ChatInput = ({ newMessages, setNewMessages }) => {
   function sendMessage() {
 
     if(inputValue === ''){
-      alert('Type a message!');
+      alert('Digite uma menssagem!');
       return;
     }
 
@@ -35,9 +35,10 @@ const ChatInput = ({ newMessages, setNewMessages }) => {
         placeholder='Send a message!'
         onChange={saveInputValue}
         value={inputValue}
+        class="border shadow-xl rounded-md p-2"
       />
       <button onClick={sendMessage}
-      className="bg-sky-500 p-2 text-4x1"
+      className="bg-sky-500/50 shadow-xl rounded-md ml-4 p-2"
       >Send</button>
     </div>
   );
